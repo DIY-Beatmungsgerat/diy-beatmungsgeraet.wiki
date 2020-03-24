@@ -41,3 +41,18 @@
 |               |                             |                                                             | Severity                | Probability of Occurance | Risk Index (R.xxx.yy) |               |                          |                                                  | Severity            | Probability of Occurance |
 | 1             |                             |                                                             |                         |                          |                       |               |                          |                                                  |                     |                          |
 | 2             |                             |                                                             |                         |                          |                       |               |                          |                                                  |                     |                          |
+
+
+# Literatur
+
+https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009
+
+https://www.fda.gov/medical-devices/letters-health-care-providers/ventilator-supply-mitigation-strategies-letter-health-care-providers
+
+https://docs.google.com/document/d/1FNPwrQjB1qW1330s5-S_-VB0vDHajMWKieJRjINCNeE/mobilebasic
+
+https://www.doccheckshop.de/notfall-erste-hilfe/beatmung-intubation/beatmungsbeutel/5770/ambu-spur-ii-einweg-beatmungsbeutel 
+
+https://www.journals.elsevier.com/hardwarex/call-for-papers/special-issue-on-open-source-covid19-medical-hardware
+
+https://www.forbes.com/sites/alexandrasternlicht/2020/03/18/theres-a-shortage-of-ventilators-for-coronavirus-patients-so-this-international-group-invented-an-open-source-alternative-thats-being-tested-next-week/#fc3d4903ba01
