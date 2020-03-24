@@ -10,12 +10,14 @@
 | ISO 10993-1 | 2018-08  | Biological evaluation of medical devices - Part 1: Evaluation and testing within a risk management process        |    |
 | IEC 62304   | 2006-05  | Medical device software - Software life-cycle processes         |    |
 | IEC 60601-1 | 2006-05  | Medical device software - Software life-cycle processes         |    |
+| IEC 60601-1-2 |2015-10   | Medical electrical equipment. General requirements for basic safety and essential performance. Collateral Standard. Electromagnetic disturbances. Requirements and tests |     | 
 | IEC 60601-1-8| 2006-10 | Medical electrical equipment - Part 1-8: General requirements for basic safety and essential performance - Collateral Standard: General requirements, tests and guidance for alarm systems in medical electrical equipment and medical electrical systems |    |
 | IEC 60601-1-8 AMD 1 | 2012-11 | Medical electrical equipment - Part 1-8: General requirements for basic safety and essential performance - Collateral standard: General requirements, tests and guidance for alarm systems in medical electrical equipment and medical electrical systems; Amendment 1 |    |
 | IEC 60601-1-8 DAM 2 | 2019-05 - Entwurf | Medical electrical equipment - Part 1-8: General requirements for basic safety and essential performance - Collateral standard: General requirements, tests and guidance for alarm systems in medical electrical equipment and medical electrical systems; Amendment 2 |    |
 | ISO 7396-1 | 2019-06 | Medical gas pipeline systems - Part 1: Pipeline systems for compressed medical gases and vacuum (ISO 7396-1:2016 + Amd 1:2017) |    |
 | ISO 11073-30200/A1 | 2015-12  | Health informatics - Point-of-care medical device communication - Part 30200: Transport profile - Cable connected - Amendment 1 (ISO/IEEE 11073-30200:2004/Amd 1:2015)| check if needed |
 | Council Directive 2017/745 | 1990-06 | Consolidated version of the regulation (EU) 2017/745 on medical devices (MDR) of 05.04.2017 including corrigendum of 13.03.2019 and 25.11.2019 | https://www.johner-institut.de/blog/wp-content/uploads/2020/02/MDR_Consolidated_EN.html |
+
 
 
 
