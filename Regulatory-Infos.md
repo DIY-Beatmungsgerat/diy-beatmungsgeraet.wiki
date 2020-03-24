@@ -2,11 +2,23 @@
 
 # Standards
 
-| Normen # | Titel | Ausgabe |
-| -------- | ----- | ------- |
-| DUMMY-1  |       |         |
-| DUMMY-2  |       |         |
-| DUMMY-3  |       |         |
+| Normen #    | Ausgabe  | Titel                                                           |
+| ----------- | -------- | --------------------------------------------------------------- |
+| ISO 13485   | 2016-03  | Medical devices - Quality management systems - Requirements for regulatory purposes        |
+| ISO 14971   | 2019-12  | Medical devices - Application of risk management to medical devices        |
+| IEC 62366-1 | 2015-02  | Medical devices - Part 1: Application of usability engineering to medical devices        |
+| ISO 10993-1 | 2018-08  | Biological evaluation of medical devices - Part 1: Evaluation and testing within a risk management process        |
+| IEC 62304   | 2006-05  | Medical device software - Software life-cycle processes         |
+| IEC 60601-1 | 2006-05  | Medical device software - Software life-cycle processes         |
+| IEC 60601-1-8| 2006-10 | Medical electrical equipment - Part 1-8: General requirements for basic safety and essential performance - Collateral Standard: General requirements, tests and guidance for alarm systems in medical electrical equipment and medical electrical systems |
+| IEC 60601-1-8 AMD 1 | 2012-11 | Medical electrical equipment - Part 1-8: General requirements for basic safety and essential performance - Collateral standard: General requirements, tests and guidance for alarm systems in medical electrical equipment and medical electrical systems; Amendment 1 |
+| IEC 60601-1-8 DAM 2 | 2019-05 - Entwurf | Medical electrical equipment - Part 1-8: General requirements for basic safety and essential performance - Collateral standard: General requirements, tests and guidance for alarm systems in medical electrical equipment and medical electrical systems; Amendment 2 |
+| ISO 7396-1 | 2019-06 | Medical gas pipeline systems - Part 1: Pipeline systems for compressed medical gases and vacuum (ISO 7396-1:2016 + Amd 1:2017) |
+| ISO 11073-30200/A1 | 2015-12  | Health informatics - Point-of-care medical device communication - Part 30200: Transport profile - Cable connected - Amendment 1 (ISO/IEEE 11073-30200:2004/Amd 1:2015)|
+
+
+
+
 
 
 
@@ -27,4 +39,3 @@
 |               |                             |                                                             | Severity                | Probability of Occurance | Risk Index (R.xxx.yy) |               |                          |                                                  | Severity            | Probability of Occurance |
 | 1             |                             |                                                             |                         |                          |                       |               |                          |                                                  |                     |                          |
 | 2             |                             |                                                             |                         |                          |                       |               |                          |                                                  |                     |                          |
-
